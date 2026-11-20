@@ -1,0 +1,9 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the courts of Vanuatu. Each file and commit names its source (`url`, `Source:`) and, for a PacLII text, the web-archive copy it was read from (`archived_copy`, `Archived-copy:`).
+
+PacLII (Pacific Islands Legal Information Institute, https://www.paclii.org, University of the South Pacific School of Law) publishes these decisions for free public access and credits the courts as their source; they are reused here for free, non-commercial public access with PacLII credited. paclii.org answers automated requests with a browser challenge and its robots.txt carries the content signal ai-train=no, so paclii.org was not crawled for this repository: every PacLII text was read from the copies Common Crawl (https://commoncrawl.org/, open data) and the Internet Archive (https://web.archive.org/) keep publicly, one at a time.
+
+Judiciary of the Republic of Vanuatu (https://courts.gov.vu/court-activity/judgments): judgments the Judiciary publishes itself on its website, read from their public pages (the official PDF's text layer where a page carries no text). The Judiciary's site states no licence for them; they are reused as public court records.
+
+Read the original for anything that matters. On request from the courts of Vanuatu or PacLII any decision will be removed.
